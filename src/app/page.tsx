@@ -63,31 +63,31 @@ export default function LandingPage() {
       description="Handcrafted treats for every occasion, from elegant celebrations to everyday indulgences, made with the finest ingredients and a touch of passion."
       leftCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg",          imageAlt: "Elegant tiered wedding cake with floral decorations"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=1",          imageAlt: "Elegant tiered wedding cake with floral decorations"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "Assortment of colorful french macarons"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=1",          imageAlt: "Assortment of colorful french macarons"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Delicious fruit tart with fresh berries"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=1",          imageAlt: "Delicious fruit tart with fresh berries"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg",          imageAlt: "Stack of warm chocolate chip cookies"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=1",          imageAlt: "Stack of warm chocolate chip cookies"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg",          imageAlt: "Fresh strawberry shortcake with whipped cream"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=2",          imageAlt: "Fresh strawberry shortcake with whipped cream"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "Rustic artisan sourdough bread loaf"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=2",          imageAlt: "Rustic artisan sourdough bread loaf"},
       ]}
       rightCarouselItems={[
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Variety of decorated cupcakes with colorful frosting"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=2",          imageAlt: "Variety of decorated cupcakes with colorful frosting"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg",          imageAlt: "Golden-brown flaky croissants on a cooling rack"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=2",          imageAlt: "Golden-brown flaky croissants on a cooling rack"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg",          imageAlt: "Warm cinnamon rolls with sweet vanilla glaze"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=3",          imageAlt: "Warm cinnamon rolls with sweet vanilla glaze"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "Assorted glazed donuts with sprinkles"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=3",          imageAlt: "Assorted glazed donuts with sprinkles"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Rich fudgy chocolate brownies"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=3",          imageAlt: "Rich fudgy chocolate brownies"},
         {
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg",          imageAlt: "Basket of freshly baked soft dinner rolls"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=3",          imageAlt: "Basket of freshly baked soft dinner rolls"},
       ]}
       buttons={[
         {
@@ -144,15 +144,15 @@ export default function LandingPage() {
         {
           id: "custom-cakes",          title: "Bespoke Cake Designs",          author: "Faith T. Owner",          description: "Collaborate with us to design the cake of your dreams, tailored to your theme, taste, and occasion. Every detail handcrafted.",          tags: [
             "Weddings",            "Birthdays",            "Anniversaries"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "Intricate custom cake with elegant detailing"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=4",          imageAlt: "Intricate custom cake with elegant detailing"},
         {
           id: "dessert-tables",          title: "Elegant Dessert Tables",          author: "Faith T. Owner",          description: "Impress your guests with a stunning array of mini desserts, cupcakes, and pastries, beautifully arranged for your event.",          tags: [
             "Catering",            "Events",            "Parties"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Luxurious dessert table with assorted mini pastries"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=4",          imageAlt: "Luxurious dessert table with assorted mini pastries"},
         {
           id: "corporate-gifts",          title: "Thoughtful Corporate Gifts",          author: "Faith T. Owner",          description: "Show appreciation to clients and employees with custom-branded baked gift boxes, a delicious way to leave a lasting impression.",          tags: [
             "Business",            "Appreciation",            "Branding"],
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg",          imageAlt: "Custom corporate gift box filled with cookies and treats"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=4",          imageAlt: "Custom corporate gift box filled with cookies and treats"},
       ]}
       title="Your Vision, Our Creation: Bringing Sweet Dreams to Life"
       description="From intricate wedding cakes to delightful dessert tables, we specialize in crafting custom baked goods that make every celebration unforgettable."
@@ -168,17 +168,17 @@ export default function LandingPage() {
       useInvertedBackground={true}
       products={[
         {
-          id: "cupcake-variety",          name: "Gourmet Cupcake Variety Pack",          price: "$28.00",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg",          imageAlt: "Assorted gourmet cupcakes with various frostings"},
+          id: "cupcake-variety",          name: "Gourmet Cupcake Variety Pack",          price: "$28.00",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=4",          imageAlt: "Assorted gourmet cupcakes with various frostings"},
         {
-          id: "chocolate-fudge",          name: "Decadent Chocolate Fudge Cake",          price: "$45.00",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "Rich slice of chocolate fudge cake with ganache"},
+          id: "chocolate-fudge",          name: "Decadent Chocolate Fudge Cake",          price: "$45.00",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=5",          imageAlt: "Rich slice of chocolate fudge cake with ganache"},
         {
-          id: "berry-tart",          name: "Seasonal Berry Tart",          price: "$32.00",          imageAlt: "Fresh berry tart with a creamy custard filling",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg"},
+          id: "berry-tart",          name: "Seasonal Berry Tart",          price: "$32.00",          imageAlt: "Fresh berry tart with a creamy custard filling",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=5"},
         {
-          id: "sourdough-bread",          name: "Artisan Sourdough Bread Loaf",          price: "$12.00",          imageAlt: "Crusty artisan sourdough bread loaf",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg"},
+          id: "sourdough-bread",          name: "Artisan Sourdough Bread Loaf",          price: "$12.00",          imageAlt: "Crusty artisan sourdough bread loaf",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=5"},
         {
-          id: "cinnamon-rolls",          name: "Homemade Cinnamon Rolls (4-pack)",          price: "$18.00",          imageAlt: "Warm cinnamon rolls with generous glaze",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg"},
+          id: "cinnamon-rolls",          name: "Homemade Cinnamon Rolls (4-pack)",          price: "$18.00",          imageAlt: "Warm cinnamon rolls with generous glaze",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=5"},
         {
-          id: "sugar-cookies",          name: "Custom Iced Sugar Cookies (dozen)",          price: "$36.00",          imageAlt: "Beautifully decorated sugar cookies",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg"},
+          id: "sugar-cookies",          name: "Custom Iced Sugar Cookies (dozen)",          price: "$36.00",          imageAlt: "Beautifully decorated sugar cookies",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=6"},
       ]}
       title="Our Delicious Creations: Freshly Baked Daily"
       description="Explore a selection of our most popular and beloved baked goods, crafted with care and the finest ingredients, fresh from our kitchen."
@@ -234,19 +234,19 @@ export default function LandingPage() {
       testimonials={[
         {
           id: "1",          name: "Sarah J.",          handle: "@SweetToothSarah",          testimonial: "Faith T Bakes made the most incredible wedding cake for us! It was not only stunning but tasted absolutely divine. Our guests are still raving about it!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Sarah J. smiling"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=6",          imageAlt: "Sarah J. smiling"},
         {
           id: "2",          name: "Mark R.",          handle: "@GourmetGuyMark",          testimonial: "I ordered a custom birthday cake, and Faith T Bakes exceeded all expectations. The detail was amazing, and the flavors were perfectly balanced. Highly recommend!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg",          imageAlt: "Mark R. enjoying a pastry"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-2vuictxc.jpg?_wi=6",          imageAlt: "Mark R. enjoying a pastry"},
         {
           id: "3",          name: "Emily C.",          handle: "@EventPlannerEm",          testimonial: "Their dessert table for my corporate event was a huge hit! Everything was fresh, beautifully presented, and incredibly delicious. Faith T Bakes is my go-to!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg",          imageAlt: "Emily C. at an event"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302621-la6nkm16.jpg?_wi=6",          imageAlt: "Emily C. at an event"},
         {
           id: "4",          name: "David L.",          handle: "@DailyDoseOfDelight",          testimonial: "The cinnamon rolls are life-changing! Seriously, I grab them every weekend. Faith T Bakes brings so much joy with every bite. A true gem!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg",          imageAlt: "David L. smiling with baked goods"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qchra7ny.jpg?_wi=7",          imageAlt: "David L. smiling with baked goods"},
         {
           id: "5",          name: "Jessica M.",          handle: "@CakeLoverJess",          testimonial: "I'm so impressed with the quality and creativity. Every cake I've ordered has been a masterpiece. Faith T Bakes truly bakes with love!",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg",          imageAlt: "Jessica M. with a beautiful cake"},
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3EGqVJbMEJcjP6xqFeVMmoTqKdp/uploaded-1780622302622-qxv5lfaw.jpg?_wi=7",          imageAlt: "Jessica M. with a beautiful cake"},
       ]}
       showRating={true}
       title="What Our Sweet Fans Say: Delightful Experiences"
